@@ -25,7 +25,7 @@ const Section1 = () => {
           <div className="flex items-center gap-1 bottom-[16px] left-12 absolute text-[#312F30]"><CircleExclamationPoint />Mualliflik huquqi buzilgan holatda<span className="text-[#00A44F] font-bold">shikoyat qiling!</span></div>
         </div>
 
-        <div className="flex flex-col">
+        <div className="flex flex-col`">
           <div className="CH2 w-[548px] pt-10 px-[64px] h-[458px] rounded-[12px] shadow-[0px_0px_3.33px_0px_#0000000D]">
             <p className="flex items-center justify-between text-[#312F30] text-3xl font-bold">1 444 500 so'm <Share2 color="#00A44F" /></p>
             <p className="mt-15 text-[#312F30] text-[18px] flex justify-between ">Mahsulotni sotilgan soni: <span className="font-medium">235 ta</span> </p>
