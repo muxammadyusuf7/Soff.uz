@@ -7,11 +7,11 @@ import Section5 from "../components/home/Section5";
 export default function Home() {
   return (
     <div className="bg-[#F5F6F7]">
-      <Section1/>
-      <Section2/>
-      <Section3/>
-      <Section4/>
-      <Section5/>
+      <Section1 />
+      <Section2 />
+      <Section3 />
+      <Section4 />
+      <Section5 />
     </div>
   )
 }
