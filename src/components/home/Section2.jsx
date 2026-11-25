@@ -6,18 +6,18 @@ const Section2 = () => {
             <p className='text-4xl font-medium  mb-11.5'>Bizning Xizmatlar Katalogimiz!</p>
             <div className='flex gap-[33px]  '>
 
-                <div className="1 relative w-[401px] h-[268px] rounded-2xl  [background-image:linear-gradient(#0009,#0009),url('/public/home/s2_bg1.png')]  bg-cover bg-center">
+                <Link to="WorksCatalog" className="1 relative w-[401px] h-[268px] rounded-2xl  [background-image:linear-gradient(#0009,#0009),url('/public/home/s2_bg1.png')]  bg-cover bg-center">
                     <p className=' pt-[30px] pl-[26px] text-white text-3xl font-bold'>Ilmiy Ishlar</p>
-                    <Link to="WorksCatalog" className='absolute flex items-center justify-center left-[27px] bottom-[23px] w-[157px] h-[45px] bg-[#00A44F]
-                     text-white font-medium rounded-[10px] hover:translate-y-[-2px] duration-200'>Ko'rib chiqish</Link>
-                </div>
+                    <div className='absolute flex items-center justify-center left-[27px] bottom-[23px] w-[157px] h-[45px] bg-[#00A44F]
+                     text-white font-medium rounded-[10px] hover:translate-y-[-2px] duration-200'>Ko'rib chiqish</div>
+                </Link>
 
-                <div className="2 relative w-[401px] h-[268px] rounded-2xl [background-image:linear-gradient(#0009,#0009),url('/public/home/s2_bg2.png')] bg-cover bg-center">
-                        <p className=' pt-[30px] pl-[26px] text-white text-3xl w-[300px] font-bold'>3D moddellar va Interier dizaynlar</p>
-                    <Link to="3DCatalog" className='absolute left-[27px] flex items-center justify-center bottom-[23px] w-[157px] h-[45px] bg-[#00A44F]
-                     hover:translate-y-[-2px] duration-200  text-white font-medium rounded-[10px]'>Ko'rib chiqish</Link>
-               
-                </div>
+                <Link to="3DCatalog" className="2 relative w-[401px] h-[268px] rounded-2xl [background-image:linear-gradient(#0009,#0009),url('/public/home/s2_bg2.png')] bg-cover bg-center">
+                    <p className=' pt-[30px] pl-[26px] text-white text-3xl w-[300px] font-bold'>3D moddellar va Interier dizaynlar</p>
+                    <div className='absolute left-[27px] flex items-center justify-center bottom-[23px] w-[157px] h-[45px] bg-[#00A44F]
+                     hover:translate-y-[-2px] duration-200  text-white font-medium rounded-[10px]'>Ko'rib chiqish</div>
+
+                </Link>
 
                 <div className="3 relative  w-[531px] h-[268px] rounded-2xl [background-image:linear-gradient(#0009,#0009),url('/public/home/s2_bg3.png')] bg-cover bg-center">
                     <p className=' pt-[30px] pl-[26px] text-white text-3xl font-bold'>Dizayn Shablonlari</p>
