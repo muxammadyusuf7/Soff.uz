@@ -5,7 +5,7 @@ import productsData from "../../data/cards-data1";
 const Section2 = () => {
     return (
         <div className="flex justify-center">
-            <div className="cards flex flex-wrap justify-center gap-4 mt-[55px] pb-[140px] px-25 gap-y-[34px] max-w-auto">
+            <div className="cards w-full flex flex-wrap justify-center gap-4 mt-[55px] pb-[140px] px-25 gap-y-[34px]">
                 {productsData.map(({ id, image, title, price }) => {
                     return (
                         <div
