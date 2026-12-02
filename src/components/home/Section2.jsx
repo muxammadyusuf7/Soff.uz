@@ -19,32 +19,32 @@ const Section2 = () => {
 
                 </Link>
 
-                <div className="3 relative  w-[531px] h-[268px] rounded-2xl [background-image:linear-gradient(#0009,#0009),url('/public/home/s2_bg3.png')] bg-cover bg-center">
+                <Link to="DizaynSH" className="3 relative  w-[531px] h-[268px] rounded-2xl [background-image:linear-gradient(#0009,#0009),url('/public/home/s2_bg3.png')] bg-cover bg-center">
                     <p className=' pt-[30px] pl-[26px] text-white text-3xl font-bold'>Dizayn Shablonlari</p>
                     <button className='absolute left-[27px] bottom-[23px] w-[157px] h-[45px] bg-[#00A44F] 
                      hover:translate-y-[-2px] duration-200 text-white font-medium rounded-[10px]'>Ko'rib chiqish</button>
-                </div>
+                </Link>
             </div>
 
             <div className='flex gap-[33px] mt-[33px]'>
 
-                <div className="5 relative  w-[531px] h-[268px] rounded-2xl [background-image:linear-gradient(#0009,#0009),url('/public/home/s2_bg4.jpg')] bg-cover bg-center">
+                <Link to="VebS" className="5 relative  w-[531px] h-[268px] rounded-2xl [background-image:linear-gradient(#0009,#0009),url('/public/home/s2_bg4.jpg')] bg-cover bg-center">
                     <p className=' pt-[30px] pl-[26px] text-white text-3xl font-bold'>Veb Saytlar</p>
                     <button className='absolute left-[27px] bottom-[23px] w-[157px] h-[45px] bg-[#00A44F] 
                      hover:translate-y-[-2px] duration-200 text-white font-medium rounded-[10px]'>Ko'rib chiqish</button>
-                </div>
+                </Link>
 
-                <div className="6 relative w-[401px] h-[268px] rounded-2xl [background-image:linear-gradient(#0009,#0009),url('/public/home/s2_bg1.png')] bg-cover bg-center">
+                <Link to="Shablon" className="6 relative w-[401px] h-[268px] rounded-2xl [background-image:linear-gradient(#0009,#0009),url('/public/home/s2_bg1.png')] bg-cover bg-center">
                     <p className=' pt-[30px] pl-[26px] text-white text-3xl font-bold'>Tayyor shablonlar</p>
                     <button className='absolute left-[27px] bottom-[23px] w-[157px] h-[45px] bg-[#00A44F] 
                      hover:translate-y-[-2px] duration-200 text-white font-medium rounded-[10px]'>Ko'rib chiqish</button>
-                </div>
+                </Link>
 
-                <div className="6 relative w-[401px] h-[268px] rounded-2xl [background-image:linear-gradient(#0009,#0009),url('/public/home/s2_bg5.png')] bg-cover bg-center">
+                <Link to="Video_lesson" className="6 relative w-[401px] h-[268px] rounded-2xl [background-image:linear-gradient(#0009,#0009),url('/public/home/s2_bg5.png')] bg-cover bg-center">
                     <p className=' pt-[30px] pl-[26px] text-white text-3xl font-bold'>Video darsliklar</p>
                     <button className='absolute left-[27px] bottom-[23px] w-[157px] h-[45px] bg-[#00A44F] 
                      hover:translate-y-[-2px] duration-200 text-white font-medium rounded-[10px]'>Ko'rib chiqish</button>
-                </div>
+                </Link>
             </div>
         </div>
     )

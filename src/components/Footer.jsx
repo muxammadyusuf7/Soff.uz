@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom"
 
 const Footer = () => {
     return (
@@ -5,7 +6,7 @@ const Footer = () => {
             <div>
                 <div className=" pt-[47px] flex pl-15 h-[340px] border-b-[0.83px] border-b-[#00A44F]">
                     <div className="1">
-                        <img width={190} src="/public/logo.png" alt="" />
+                    <Link to="/"><img width={190} src="/public/logo.png" alt="" /></Link>
                         <p className="text-2xl font-bold mt-[35px]">Raqamli  xizmatlar bozori</p>
                     </div>
 
@@ -20,19 +21,19 @@ const Footer = () => {
 
                     <ul className="ml-[100px] flex flex-col gap-4 text-[#312F30]">
                         <li className="text-[#312F30] font-bold text-[18px]">Xizmatlar katalogi</li>
-                        <li>Ilmiy ishlar</li>
-                        <li>3D modellar</li>
-                        <li>Dizayn shablonlari</li>
-                        <li>Veb saytlar</li>
-                        <li>Video</li>
+                        <a href="WorksCatalog">Ilmiy ishlar</a>
+                        <a href="3DCatalog">3D modellar</a>
+                        <a href="DizaynSH">Dizayn shablonlari</a>
+                        <a href="VebS">Veb saytlar</a>
+                        <a href="Video_lesson">Video</a>
                     </ul>
 
                     <ul className="ml-[80px] flex flex-col gap-4 text-[#312F30]">
                         <li className="text-[#312F30] font-bold text-[18px]">Ijtimoiy tarmoqlarimiz</li>
-                        <li className="flex gap-[10px]"><img src="/public/home/s6_icon1.png" />@soffuz</li>
-                        <li className="flex gap-[10px]"><img src="/public/home/s6_icon2.png" />t.me/soff_uz</li>
-                        <li className="flex gap-[10px]"><img src="/public/home/s6_icon3.png" />soffuz_</li>
-                        <li className="flex gap-[10px]"><img src="/public/home/s6_icon4.png" />Soff Hub</li>
+                        <a href="https://www.youtube.com/@soffuz" className="flex gap-[10px]"><img src="/public/home/s6_icon1.png" />@soffuz</a>
+                        <a href="https://telegram.me/soff_uz" className="flex gap-[10px]"><img src="/public/home/s6_icon2.png" />t.me/soff_uz</a>
+                        <a href="https://www.instagram.com/soff_uz_/" className="flex gap-[10px]"><img src="/public/home/s6_icon3.png" />soffuz_</a>
+                        <a href="https://soff.uz/product/informatika-va-at-github" className="flex gap-[10px]"><img src="/public/home/s6_icon4.png" />Soff Hub</a>
                     </ul>
 
 
