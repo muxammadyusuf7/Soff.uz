@@ -32,7 +32,7 @@ const Section2 = () => {
                             <Link to="/Deteil"><div className="absolute w-full h-[85%]"></div>
                                 <img className="absolute z-[-1] w-full h-[85%] object-cover rounded-t-[5px]" src={e?.image_url} alt="" />
                             </Link>
-                            <div claFssName=" flex gap-2 pt-[6px] px-[13px]">
+                            <div className=" flex gap-2 pt-[6px] px-[13px]">
                                 <p className="px-[9px] font-medium bg-white rounded-[28px] py-[2]">stl</p>
                                 <p className="px-[9px] font-medium bg-white rounded-[28px] py-[2]">ztl</p>
                                 <p className="px-[9px] font-medium bg-white rounded-[28px] py-[2]">obj</p>

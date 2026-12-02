@@ -33,7 +33,7 @@ const Section1 = () => {
                     <div className="flex py-[5px] gap-[10px] overflow-x-auto scrollbar-none w-[1350px]">
 
                         <div className="shrink-0   cursor-pointer hover:translate-y-[-2px] duration-75 w-[245px] mr-5 flex items-center justify-center gap-[18px] text-white 
-                             h-[45px] rounded-[8px] bg-[#00A44F]"><img src="/public/WorksCatalog/windows_icon.png" alt="" /> Barcha Katalog <ChevronDown className="mt-1" color="white" />
+                             h-[45px] rounded-[8px] bg-[#00A44F]"><img src="/public/window.png" alt="" /> Barcha Katalog <ChevronDown className="mt-1" color="white" />
                         </div>
 
                         {parentCategory?.children?.map((e, i) => {
